@@ -1,0 +1,22 @@
+{
+  "stocks_considered": [
+    "HDFCBANK.NS",
+    "RELIANCE.NS",
+    "TCS.NS"
+  ],
+  "selected_stocks": [
+    "HDFCBANK.NS",
+    "RELIANCE.NS"
+  ],
+  "method": "Classical (Quantum failed)",
+  "quantum_success": false,
+  "classical_solution": [
+    1.0,
+    1.0,
+    0.0
+  ],
+  "classical_value": 0.0011136753284859999,
+  "quantum_value": null,
+  "comparison": "classical_better",
+  "timestamp": "2026-02-05T07:19:56.350724"
+}

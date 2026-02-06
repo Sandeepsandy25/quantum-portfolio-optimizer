@@ -1,0 +1,99 @@
+{
+  "initial_capital": 100000.0,
+  "final_value": 94294.08977408285,
+  "profit_loss": -5705.910225917149,
+  "return_percentage": -5.705910225917148,
+  "trades_count": 2,
+  "stocks_used": [],
+  "method": "Classical (Quantum failed)",
+  "quantum_success": false,
+  "simulation_days": 12,
+  "timestamp": "2026-02-06T13:05:58.443735",
+  "portfolio_history": [
+    {
+      "Date": "2025-02-07",
+      "Value": 99404.84708398687,
+      "Stocks_held": 2,
+      "Daily_PnL": -595.152916013131
+    },
+    {
+      "Date": "2025-02-10",
+      "Value": 98405.243384616,
+      "Stocks_held": 2,
+      "Daily_PnL": -999.6036993708728
+    },
+    {
+      "Date": "2025-02-11",
+      "Value": 96296.62483766874,
+      "Stocks_held": 1,
+      "Daily_PnL": -2108.6185469472534
+    },
+    {
+      "Date": "2025-02-12",
+      "Value": 96451.99430567275,
+      "Stocks_held": 1,
+      "Daily_PnL": 155.3694680040062
+    },
+    {
+      "Date": "2025-02-13",
+      "Value": 96190.1654090804,
+      "Stocks_held": 1,
+      "Daily_PnL": -261.82889659235855
+    },
+    {
+      "Date": "2025-02-14",
+      "Value": 96108.1645598825,
+      "Stocks_held": 1,
+      "Daily_PnL": -82.0008491978896
+    },
+    {
+      "Date": "2025-02-17",
+      "Value": 96755.53556339121,
+      "Stocks_held": 1,
+      "Daily_PnL": 647.371003508708
+    },
+    {
+      "Date": "2025-02-18",
+      "Value": 96919.53726178699,
+      "Stocks_held": 1,
+      "Daily_PnL": 164.0016983957792
+    },
+    {
+      "Date": "2025-02-19",
+      "Value": 97038.93969643905,
+      "Stocks_held": 1,
+      "Daily_PnL": 119.4024346520581
+    },
+    {
+      "Date": "2025-02-20",
+      "Value": 95885.18247989444,
+      "Stocks_held": 1,
+      "Daily_PnL": -1153.7572165446074
+    },
+    {
+      "Date": "2025-02-21",
+      "Value": 96040.55194789845,
+      "Stocks_held": 1,
+      "Daily_PnL": 155.3694680040062
+    },
+    {
+      "Date": "2025-02-24",
+      "Value": 94294.08977408285,
+      "Stocks_held": 0,
+      "Daily_PnL": -1746.4621738155984
+    }
+  ],
+  "trades": [
+    {
+      "date": "2025-02-11",
+      "action": "SELL RELIANCE.NS (Stop Loss: -3.39%)"
+    },
+    {
+      "date": "2025-02-24",
+      "action": "SELL HDFCBANK.NS (Stop Loss: -3.49%)"
+    }
+  ],
+  "volatility": 14.613382096188024,
+  "sharpe_ratio": -8.187749676491054,
+  "win_rate": 41.66666666666667
+}
